@@ -1,6 +1,6 @@
 # Hi, I'm Syed Saad 👋  
 
-🎓 **Final-Year Computer Science Engineering Student**  
+🎓 **Computer Science Engineering graduate 2026**  
 💻 **Python & Machine Learning**
 
 # 💫 About Me:
