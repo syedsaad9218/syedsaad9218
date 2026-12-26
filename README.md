@@ -1,120 +1,54 @@
-<div align="center">
+# 💫 About Me:
 
-# Hi, I'm Syed Saad Ahmed 👋
+👋 Hi, I'm **Syed Saad Ahmed**, a Computer Science Engineering graduate, Python Developer, and Generative AI enthusiast based in Hyderabad, India.
 
-### Python Developer · Generative AI Engineer · MLOps Enthusiast
+💼 Currently working as a **Python Developer at Antro-PAI Technologies Private Limited** and previously worked as an **MLOps Intern at LeMiCi IQ**.
 
-Building reliable backend systems, intelligent AI workflows, and practical machine-learning applications.
+🚀 Passionate about building **scalable backend architectures, intelligent AI-powered applications, secure RESTful APIs, and production-ready AI solutions.**
 
-📍 Hyderabad, India · 🎓 B.Tech in Computer Science Engineering (2026)
+🔭 I’m currently working on **enterprise-grade backend applications, Generative AI integrations, LLM-powered automation, AI safety mechanisms, and scalable software solutions using Python, Django, DRF, FastAPI, and PostgreSQL.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-saad-ahmed-a01a21273/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedsaadsaad07@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-syedsaad9218-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedsaad9218)
+👯 I’m looking to collaborate on **Generative AI, AI Agents, Agentic Workflows, RAG-based applications, Python backend development, MLOps, and open-source AI projects.**
 
-</div>
+🤝 I’m looking for help with **distributed systems, scalable system architecture, LLM performance optimization, model deployment, and production-grade cloud infrastructure.**
 
----
+🌱 I’m currently learning **advanced agentic workflows, multi-agent systems, LLM orchestration, system design, AI safety, and cloud-native architectures.**
 
-## 👨‍💻 About Me
+🛡️ I have hands-on experience in **LLM evaluation, AI Guardrails, prompt injection detection, jailbreak detection, PII detection, responsible AI, experiment tracking, and LLM observability.**
 
-I'm a **Python Developer** with hands-on experience building **enterprise REST APIs, AI-powered recruitment workflows, LLM evaluation systems, and machine-learning applications**.
+🧠 My areas of interest include **Generative AI, Agentic AI, Machine Learning, Deep Learning, Backend Engineering, MLOps, and AI Security.**
 
-- 🔭 **Currently:** Python Developer at **Antro-PAI Technologies Private Limited**, working on Django/DRF backends, recruitment and HR systems, and AI-based resume screening.
-- 🤖 **GenAI focus:** LLM orchestration, RAG, agentic workflows, Ollama, LangChain/LangGraph, and AI guardrails.
-- 🛡️ **AI safety:** Prompt-injection detection, PII protection, jailbreak detection, policy validation, and LLM evaluation.
-- ⚙️ **Engineering:** Python, FastAPI, Django, PostgreSQL, MLflow, REST APIs, and deployment workflows.
-- 🤝 **Interested in:** Python backend engineering, GenAI applications, MLOps, and open-source collaboration.
+💬 Ask me about **Python, Django, Django REST Framework, FastAPI, Flask, LangChain, LangGraph, Ollama, LiteLLM, Bifrost, RAG, Guardrails AI, MLflow, PyTorch, REST APIs, and PostgreSQL.**
 
-## 🧰 Tech Stack
+🏆 Secured a **Top 8 finish among 1,300+ teams at the Google Developers Group Hyderabad × Google DeepMind Hackathon**, where my team developed and deployed a multimodal AI application within 4 hours.
 
-**Languages & Web**
+🎓 Bachelor of Technology in **Computer Science Engineering — JNTUH, 2026.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+⚡ Fun fact: **I enjoy turning complex AI concepts into practical, scalable, and meaningful real-world applications. For me, building AI is not just about making models work — it's about making them reliable, secure, and useful.**
 
-**Generative AI, Agents & Safety**
+> Building intelligent systems at the intersection of Backend Engineering, Generative AI, and MLOps.
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![LiteLLM](https://img.shields.io/badge/LiteLLM-3563E9?style=flat-square) ![Bifrost](https://img.shields.io/badge/Bifrost-5569C1?style=flat-square) ![Guardrails](https://img.shields.io/badge/Guardrails_AI-4D4D4D?style=flat-square)
 
-`RAG` · `AI Agents` · `Prompt Engineering` · `Tool Calling` · `Vector Search` · `LLM Evaluation` · `Prompt Injection Detection` · `Content Moderation`
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/saadahmed9218) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/syedsaad9218) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/syed-saad-ahmed-a01a21273/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@syedsaadsaad07) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/SaadAhmed9218) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syedsaadsaad07@gmail.com) 
 
-**ML, Data & MLOps**
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=syedsaad9218&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=syedsaad9218&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=syedsaad9218&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=syedsaad9218&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-`YOLOv8` · `CNN-LSTM` · `XGBoost` · `Model Evaluation` · `Matplotlib`
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-**Databases, Cloud & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-`SQLAlchemy` · `FAISS` · `ChromaDB` · `AWS EC2 / S3 / SageMaker` · `Swagger/OpenAPI` · `Pytest`
-
-## 💼 Experience
-
-### Python Developer — Antro-PAI Technologies Private Limited
-**Dec 2026 – Present**
-
-- Develop enterprise backends and REST APIs with **Python, Django, DRF, and PostgreSQL**.
-- Work on a **Recruitment Management System (RMS)** covering clients, jobs, recruiter assignments, and candidates.
-- Integrate an **Ollama-powered ATS** for resume screening, job-description matching, scoring, and shortlisting, with validation guardrails.
-- Build **HRMS** features for employee management, attendance, leave, payroll, and role-based access.
-- Configure office LAN deployment with **Waitress, Caddy, HTTPS, and PostgreSQL**.
-
-### MLOps Intern — LeMiCi IQ
-**Mar 2026 – Aug 2026**
-
-- Built GenAI workflows and FastAPI services integrating **LiteLLM and Bifrost**.
-- Developed custom **Guardrails AI** validators for prompt injection, jailbreaks, PII, and toxic content.
-- Worked on **LLM evaluation**, refusal analysis, policy compliance, and MLflow tracing.
-- Built Python/Playwright scraping pipelines and contributed to **RAG evaluation**.
-
-## 🚀 Featured Projects
-
-### 🩺 SurgiMind — Real-Time Laparoscopic Surgery Analysis
-A medical-video analysis platform combining **YOLOv8 instrument detection** with **CNN-LSTM surgical phase classification**, Flask integration, and PDF/DICOM reporting.
-
-**Results:** 0.424 mAP@0.5 for instrument detection; 70–78% validation accuracy for surgical phase recognition.
-
-`Python` `PyTorch` `YOLOv8` `CNN-LSTM` `Flask`
-
-### 💸 SpendWise — Bucket-Based Wallet & Expense Control API
-A wallet API for adding funds, allocating budgets into buckets, controlling spending, and viewing transaction history. Built with **FastAPI, SQLAlchemy, SQLite**, and interactive Swagger/OpenAPI docs.
-
-`Python` `FastAPI` `SQLAlchemy` `SQLite` `REST APIs`
-
-### 🎬 GenMedia Studio — Multimodal AI Advertisement Platform
-A multimodal workflow that turns creative briefs into advertisements through chained **image, video, and audio generation**, with storyboarding, conversational editing, visual continuity, and version history.
-
-`Multimodal AI` `Gemini` `Generative Media` `AI Workflows`
-
-## 🏆 Achievement
-
-🏅 **Top 8 among 1,300+ teams** — Google Developers Group Hyderabad × Google DeepMind Hackathon. Co-built and deployed **GenMedia Studio** during a four-hour hackathon.
-
-## 📜 Certification
-
-- **AI Foundations — OpenAI** (Sep 2026 – Mar 2027, as listed on my resume)
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=syedsaad9218&show_icons=true&theme=github_dark&hide_border=true" alt="Syed Saad's GitHub statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedsaad9218&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=syedsaad9218&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=syedsaad9218&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=syedsaad9218&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<div align="center">
-
-### 🤝 Let's Connect
-
-I'm always interested in connecting with people building useful **Python, AI, and backend engineering** projects.
-
-[LinkedIn](https://www.linkedin.com/in/syed-saad-ahmed-a01a21273/) · [Email](mailto:syedsaadsaad07@gmail.com) · [GitHub](https://github.com/syedsaad9218)
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
